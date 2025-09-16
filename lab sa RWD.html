@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-image: url('https://images.freecreatives.com/wp-content/uploads/2016/04/Beautiful-Plain-Website-Background.jpg');
+            color: #ffffff;
+        }
+        main {
+            display: flex;
+            gap: 20px;
+            flex-direction: row;
+            padding: 12px;
+        }
+        .Card1 {
+            border-width: 4px;
+            border-radius: 12px;
+            border-style: solid;
+            border-color: #FFD700;
+            padding: 20px;
+        }
+        .Card2 {
+            border-width: 4px;
+            border-radius: 12px;
+            border-style: solid;
+            border-color: #FFD700;
+            padding: 20px;
+        }
+        .Card3 {
+            border-width: 4px;
+            border-radius: 12px;
+            border-style: solid;
+            border-color: #FFD700;
+            padding: 20px;
+        }
+        button {
+            background-color: #2E5A88;
+        }
+        button[type="button"]:hover {
+            background: #182bff;
+        }
+
+        @media (max-width: 600px) {
+            body {  
+                font-family: 'Times New Roman', Times, serif;
+                background-image: u rl('https://images.freecreatives.com/wp-content/uploads/2016/04/Beautiful-Plain-Website-Background.jpg');
+                color: rgb(255, 255, 255);
+            }
+            header {
+                background: gold;
+                color: black;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                text-align: center;
+                border-radius: 12px;
+                font-size: 18px;
+                padding: 2px;
+            }
+            .main {
+                display: block;
+            }
+            .Card1 {
+                text-align: center;
+            }
+            .Card2 {
+                text-align: center;
+            }
+            .Card3 {
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>This is the Title.</h1>
+        <p>Short Description</p>
+    </header>
+    <main class="main">
+        <article class="Card1">
+            <h2>Card 1</h2>
+            <p>Click to show the 1st Card.</p>
+            <button type="button"> Click Here!!!</button>
+        </article>
+        <article class="Card2">
+            <h2>Card 2</h2>
+            <p>Click to show the 2nd Card.</p>
+            <button type="button"> Click Here!!!</button>
+        </article>
+        <article class="Card3">
+            <h2>Card 3</h2>
+            <p>Click to show the 3rd Card.</p>
+            <button type="button">Click Here!!!</button>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2025 All Rights Reserved</p>
+    </footer>
+</body>
+</html>
